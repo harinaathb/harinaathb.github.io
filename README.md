@@ -1,47 +1,64 @@
-# Harinaath B | Portfolio
+# Harinaath B | Personal Portfolio
 
-Personal portfolio of Harinaath B, a software engineering student at VIT Chennai who builds AI and full-stack products.
+A personal portfolio showcasing my work, projects, and journey as a Software Engineering student at VIT Chennai, with a focus on building practical AI-driven solutions.
 
-**Live site:** https://harinaathb.github.io/
+**Live Website:** https://harinaathb.github.io/
 
-## Highlights
+## Overview
 
-- Animated hero with a cursor-reactive network background and a click-to-shatter glass effect
-- Glass-shatter loading screen, scroll-driven animations and a sticky stacking project list
-- Orbiting tech-stack diagram built with [anime.js](https://animejs.com/)
-- Responsive, keyboard accessible, and respects `prefers-reduced-motion`
-- No build step: a single `index.html` with inline CSS and JavaScript
+This portfolio serves as a central place to explore my technical projects, skills, experience, and professional background.
 
-## Structure
+It is designed with a clean, responsive interface to provide an engaging browsing experience across desktop and mobile devices.
 
-```
-index.html     the whole site
-404.html       custom not-found page
-og-image.jpg   social sharing preview
-robots.txt     crawler rules
-sitemap.xml    sitemap
-```
+## Features
 
-## Run locally
+- Interactive and responsive user interface
+- Dedicated sections for projects, skills, and professional background
+- Smooth animations and interactive visual elements
+- Optimized navigation and browsing experience
+- Accessibility considerations and reduced-motion support
+- Custom 404 page
 
-Open `index.html` in a browser, or serve the folder:
+## Getting Started
 
-```bash
-python3 -m http.server 8000
-```
+To run the portfolio locally:
 
-## Deploy on GitHub Pages
+1. Clone the repository:
 
-1. Create a repository named `harinaathb.github.io` and push these files to the `main` branch.
-2. Open **Settings > Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
-3. The site goes live at `https://harinaathb.github.io/` within a minute or two.
+   ```bash
+   git clone https://github.com/harinaathb/harinaathb.github.io.git
+   ```
 
-If you use a different repository name or a custom domain, replace `https://harinaathb.github.io/` in `index.html`, `robots.txt` and `sitemap.xml`.
+2. Navigate to the project directory:
 
-## Built with
+   ```bash
+   cd harinaathb.github.io
+   ```
 
-HTML, CSS and vanilla JavaScript, [anime.js](https://animejs.com/) 3.2.1 (cdnjs), and the Instrument Serif and Hanken Grotesk typefaces from Google Fonts.
+3. Open `index.html` in your browser.
+
+   Alternatively, start a local server:
+
+   ```bash
+   python -m http.server 8000
+   ```
+
+   Visit `http://localhost:8000` in your browser.
+
+## Deployment
+
+The portfolio is hosted using **GitHub Pages**.
+
+Updates pushed to the `main` branch are published through GitHub Pages.
+
+**Live URL:** https://harinaathb.github.io/
 
 ## Contact
 
-[LinkedIn](https://linkedin.com/in/harinaathb) | [GitHub](https://github.com/harinaathb) | harinaath.b2024official@gmail.com
+- **LinkedIn:** https://linkedin.com/in/harinaathb
+- **GitHub:** https://github.com/harinaathb
+- **Email:** harinaath.b2024official@gmail.com
+
+---
+
+*Built and maintained by Harinaath B.*
